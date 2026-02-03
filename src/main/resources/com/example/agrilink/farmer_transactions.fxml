@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="600.0" prefWidth="900.0" style="-fx-background-color: #f9fafb;" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.agrilink.controller.FarmerTransactions">
+
+    <!-- Sidebar -->
+    <AnchorPane prefHeight="600.0" prefWidth="220.0" style="-fx-background-color: #A8DF8E; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.08), 20, 0, 4, 0);">
+        <ImageView fitHeight="60" fitWidth="160" layoutX="30" layoutY="25.0" preserveRatio="true">
+            <image><Image url="@images/logo.png" /></image>
+        </ImageView>
+        <VBox layoutX="20" layoutY="120" spacing="15">
+            <Button fx:id="dashboardButton" onAction="#dashboardButton" onMouseEntered="#hoverIn" onMouseExited="#hoverOut" prefHeight="40" prefWidth="180" style="-fx-background-color: #ffffff; -fx-text-fill: #2c3e50; -fx-font-size: 15px; -fx-font-weight: 500; -fx-background-radius: 14; -fx-border-color: #e5e7eb; -fx-border-radius: 14;" text="Dashboard" />
+            <Button fx:id="proButton" onAction="#proButtonClick" onMouseEntered="#hoverIn" onMouseExited="#hoverOut" prefHeight="38" prefWidth="180" style="-fx-background-color: #ffffff; -fx-text-fill: #2c3e50; -fx-font-size: 15px; -fx-font-weight: 500; -fx-background-radius: 14; -fx-border-color: #e5e7eb; -fx-border-radius: 14;" text="My Products" />
+            <Button fx:id="anaButton" onAction="#anaButtonClick" onMouseEntered="#hoverIn" onMouseExited="#hoverOut" prefHeight="38" prefWidth="180" style="-fx-background-color: #ffffff; -fx-text-fill: #2c3e50; -fx-font-size: 15px; -fx-font-weight: 500; -fx-background-radius: 14; -fx-border-color: #e5e7eb; -fx-border-radius: 14;" text="Analytics" />
+            <Button fx:id="traButton" prefHeight="38" prefWidth="180" style="-fx-background-color: linear-gradient(to right, #2ecc71, #27ae60); -fx-text-fill: white; -fx-font-size: 16px; -fx-font-weight: 600; -fx-background-radius: 16; -fx-cursor: hand; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.18), 10, 0, 0, 3);" text="My Transactions" />
+            <Button fx:id="trainingButton" onAction="#trainingButtonClick" onMouseEntered="#hoverIn" onMouseExited="#hoverOut" prefHeight="38" prefWidth="180" style="-fx-background-color: #ffffff; -fx-text-fill: #2c3e50; -fx-font-size: 15px; -fx-font-weight: 500; -fx-background-radius: 14; -fx-border-color: #e5e7eb; -fx-border-radius: 14;" text="Training" />
+            <Button fx:id="subButton" onAction="#subButtonClick" onMouseEntered="#hoverIn" onMouseExited="#hoverOut" prefHeight="38" prefWidth="180" style="-fx-background-color: #ffffff; -fx-text-fill: #2c3e50; -fx-font-size: 15px; -fx-font-weight: 500; -fx-background-radius: 14; -fx-border-color: #e5e7eb; -fx-border-radius: 14;" text="Subscription" />
+            <Button fx:id="setButton" onAction="#setButtonClick" onMouseEntered="#hoverIn" onMouseExited="#hoverOut" prefHeight="38" prefWidth="180" style="-fx-background-color: #ffffff; -fx-text-fill: #2c3e50; -fx-font-size: 15px; -fx-font-weight: 500; -fx-background-radius: 14; -fx-border-color: #e5e7eb; -fx-border-radius: 14;" text="Settings" />
+        </VBox>
+
+        <!-- Logout -->
+        <Button fx:id="logOutClick" layoutX="20.0" layoutY="546.0" onAction="#logOutClick" onMouseEntered="#hoverIn" onMouseExited="#hoverOut" prefHeight="40" prefWidth="180" style="-fx-background-color: #fef2f2; -fx-text-fill: #b91c1c; -fx-font-size: 15px; -fx-font-weight: 600; -fx-background-radius: 16;" text="Log Out" />
+      <Label layoutX="86.0" layoutY="65.0" prefHeight="32.0" prefWidth="104.0" text="farmer panel" textFill="WHITE">
+         <font>
+            <Font name="Serif Bold" size="18.0" />
+         </font>
+      </Label>
+    </AnchorPane>
+
+    <!-- Transaction Table -->
+    <TableView fx:id="transactionTable" layoutX="229.0" layoutY="120.0" prefHeight="466.0" prefWidth="662.0">
+        <columns>
+            <TableColumn fx:id="productidCol" prefWidth="100" text="Product id" />
+            <TableColumn fx:id="buyeridcol" prefWidth="100" text="Buyer id" />
+            <TableColumn fx:id="priceCol" prefWidth="100" text="Price" />
+            <TableColumn fx:id="statusCol" prefWidth="150" text="Status" />
+            <TableColumn fx:id="dateCol" prefWidth="200" text="Date" />
+        </columns>
+    </TableView>
+
+    <Label layoutX="230.0" layoutY="37.0" text="My Transactions">
+        <font><Font name="System Bold" size="24.0" /></font>
+    </Label>
+
+</AnchorPane>

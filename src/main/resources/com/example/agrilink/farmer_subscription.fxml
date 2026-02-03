@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="600.0" prefWidth="900.0" style="-fx-background-color: #f9fafb;" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.agrilink.controller.FarmerSubscription">
+
+    <!-- ================= SIDEBAR ================= -->
+    <AnchorPane prefWidth="220.0" style="-fx-background-color: #A8DF8E;                        -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.08), 20, 0, 4, 0);" AnchorPane.bottomAnchor="0" AnchorPane.leftAnchor="0" AnchorPane.topAnchor="0">
+
+        <!-- Logo -->
+        <ImageView fitHeight="60" fitWidth="160" layoutX="30" layoutY="25" preserveRatio="true">
+            <image>
+                <Image url="@images/logo.png" />
+            </image>
+        </ImageView>
+
+
+
+        <!-- Menu -->
+        <VBox layoutX="20" layoutY="120" spacing="15">
+            <Button fx:id="dashboardButton" onAction="#dashboardButton" onMouseEntered="#hoverIn" onMouseExited="#hoverOut" prefHeight="40" prefWidth="180" style="-fx-background-color: #ffffff; -fx-text-fill: #2c3e50; -fx-font-size: 15px; -fx-font-weight: 500; -fx-background-radius: 14; -fx-border-color: #e5e7eb; -fx-border-radius: 14;" text="Dashboard" />
+            <Button onAction="#proButtonClick" onMouseEntered="#hoverIn" onMouseExited="#hoverOut" prefHeight="40" prefWidth="180" style="-fx-background-color: #ffffff; -fx-text-fill: #2c3e50; -fx-font-size: 15px; -fx-font-weight: 500; -fx-background-radius: 14; -fx-border-color: #e5e7eb; -fx-border-radius: 14;" text="My Products" />
+            <Button onAction="#anaButtonClick" onMouseEntered="#hoverIn" onMouseExited="#hoverOut" prefHeight="40" prefWidth="180" style="-fx-background-color: #ffffff; -fx-text-fill: #2c3e50; -fx-font-size: 15px; -fx-font-weight: 500; -fx-background-radius: 14; -fx-border-color: #e5e7eb; -fx-border-radius: 14;" text="Analytics" />
+            <Button onAction="#traButtonClick" onMouseEntered="#hoverIn" onMouseExited="#hoverOut" prefHeight="40" prefWidth="180" style="-fx-background-color: #ffffff; -fx-text-fill: #2c3e50; -fx-font-size: 15px; -fx-font-weight: 500; -fx-background-radius: 14; -fx-border-color: #e5e7eb; -fx-border-radius: 14;" text="My Transactions" />
+            <Button onAction="#trainingButtonClick" onMouseEntered="#hoverIn" onMouseExited="#hoverOut" prefHeight="40" prefWidth="180" style="-fx-background-color: #ffffff; -fx-text-fill: #2c3e50; -fx-font-size: 15px; -fx-font-weight: 500; -fx-background-radius: 14; -fx-border-color: #e5e7eb; -fx-border-radius: 14;" text="Training" />
+
+            <Button fx:id="subButton" prefHeight="40" prefWidth="180" style="-fx-background-color: linear-gradient(to right, #2ecc71, #27ae60);                            -fx-text-fill: white;                            -fx-font-weight: bold;                            -fx-background-radius: 16;" text="Subscription" />
+            <Button fx:id="setButtonClick" onAction="#setButtonClick" onMouseEntered="#hoverIn" onMouseExited="#hoverOut" prefHeight="40" prefWidth="180" style="-fx-background-color: #ffffff; -fx-text-fill: #2c3e50; -fx-font-size: 15px; -fx-font-weight: 500; -fx-background-radius: 14; -fx-border-color: #e5e7eb; -fx-border-radius: 14;" text="Settings" />
+        </VBox>
+
+
+
+        <!-- Logout -->
+        <Button layoutX="20" layoutY="540" prefHeight="40" prefWidth="180" style="-fx-background-color: #fef2f2;                        -fx-text-fill: #b91c1c;                        -fx-font-weight: bold;                        -fx-background-radius: 16;" text="Log Out" />
+      <Label layoutX="79.0" layoutY="65.0" prefHeight="32.0" prefWidth="104.0" text="farmer panel" textFill="WHITE">
+         <font>
+            <Font name="Serif Bold" size="18.0" />
+         </font>
+      </Label>
+    </AnchorPane>
+
+    <!-- ================= MAIN CONTENT ================= -->
+    <VBox spacing="30" AnchorPane.bottomAnchor="30" AnchorPane.leftAnchor="250" AnchorPane.rightAnchor="30" AnchorPane.topAnchor="30">
+
+        <!-- Title -->
+        <VBox alignment="CENTER" spacing="8">
+            <Label style="-fx-font-size: 28px; -fx-font-weight: bold;" text="Choose Your Plan" />
+            <Label style="-fx-text-fill: #777;" text="Upgrade your membership to unlock premium features" />
+        </VBox>
+
+        <!-- Cards -->
+        <HBox alignment="CENTER" prefWidth="635.0" spacing="30">
+
+            <!-- STARTER -->
+            <VBox prefWidth="260" spacing="15" style="-fx-background-color: white;                          -fx-border-color: #ddd;                          -fx-border-radius: 15;                          -fx-background-radius: 15;                          -fx-padding: 25;">
+
+                <Label style="-fx-font-size: 18px; -fx-font-weight: bold;" text="Starter" />
+                <Label style="-fx-font-size: 30px; -fx-font-weight: bold;" text="Free" />
+                <Label style="-fx-text-fill: #777;" text="Forever Free" />
+
+                <Separator />
+
+                <Label text="✓ List up to 5 products" />
+                <Label text="✓ Basic order management" />
+                <Label text="✓ Standard support" />
+                <Label text="✓ Training videos" />
+
+                <Button maxWidth="Infinity" style="-fx-background-color: transparent;                                -fx-border-color: #ccc;                                -fx-border-radius: 20;" text="Current Plan" />
+            </VBox>
+
+            <!-- MOUSUMI -->
+            <VBox prefWidth="280" spacing="15" style="-fx-background-color: white;                          -fx-border-color: orange;                          -fx-border-width: 2;                          -fx-border-radius: 18;                          -fx-background-radius: 18;                          -fx-padding: 25;">
+
+                <Label style="-fx-background-color: orange;                               -fx-text-fill: white;                               -fx-padding: 4 12;                               -fx-background-radius: 12;" text="Most Popular" />
+
+                <Label style="-fx-font-size: 20px; -fx-font-weight: bold;" text="Mousumi" />
+                <Label style="-fx-font-size: 22; -fx-font-weight: bold;" text="৳299 / month" />
+
+                <Separator />
+
+                <Label text="✓ List up to 25 products" />
+                <Label text="✓ Priority order matching" />
+                <Label text="✓ Featured listing boost" />
+                <Label text="✓ WhatsApp support" />
+                <Label text="✓ Analytics dashboard" />
+                <Label text="✓ Weather updates" />
+
+                <Button maxWidth="Infinity" style="-fx-background-color: orange; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 20; -fx-cursor: hand;" text="Upgrade to Mousumi" />
+            </VBox>
+
+            <!-- MOHAJAN -->
+            <VBox prefWidth="260" spacing="15" style="-fx-background-color: white;                          -fx-border-color: #ddd;                          -fx-border-radius: 15;                          -fx-background-radius: 15;                          -fx-padding: 25;">
+
+                <Label style="-fx-font-size: 18px; -fx-font-weight: bold;" text="Mohajan" />
+                <Label prefHeight="25.0" prefWidth="136.0" style="-fx-font-size: 20; -fx-font-weight: bold;" text="৳699 / month" />
+
+                <Separator />
+
+                <Label text="✓ Unlimited products" />
+                <Label text="✓ Top search placement" />
+                <Label text="✓ Dedicated manager" />
+                <Label text="✓ Premium analytics" />
+                <Label text="✓ Priority payments" />
+                <Label text="✓ Custom branding" />
+
+                <Button maxWidth="Infinity" prefHeight="25.0" prefWidth="126.0" style="-fx-background-color: #2e7d32; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 20; -fx-font-size: 11; -fx-cursor: hand;" text="Upgrade to Mohajan" />
+            </VBox>
+
+        </HBox>
+    </VBox>
+
+</AnchorPane>

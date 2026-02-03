@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.RadioButton?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.control.ToggleGroup?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane prefHeight="600.0" prefWidth="900.0" style="-fx-background-color: #ffffff;" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.agrilink.controller.Register">
+    <children>
+        <ImageView fitHeight="605.0" fitWidth="650.0" layoutX="-153.0" layoutY="-4.0" pickOnBounds="true">
+            <image>
+                <Image url="@images/farmer.jpg" />
+            </image></ImageView>
+        <TextField fx:id="emailField" layoutX="524.0" layoutY="255.0" prefHeight="36.0" prefWidth="274.0" promptText="Enter your email" style="-fx-background-color: #ffffff; -fx-border-color: #E5E5E5; -fx-border-radius: 10;" />
+        <PasswordField fx:id="passwordField" layoutX="524.0" layoutY="376.0" prefHeight="36.0" prefWidth="274.0" promptText="Enter your password" style="-fx-background-color: #ffffff; -fx-border-radius: 10; -fx-border-color: #E5E5E5;" />
+        <Text layoutX="524.0" layoutY="250.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Email">
+            <font>
+                <Font name="System Bold" size="14.0" />
+            </font>
+        </Text>
+        <Text layoutX="528.0" layoutY="371.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Password">
+            <font>
+                <Font name="System Bold" size="14.0" />
+            </font>
+        </Text>
+        <Text layoutX="524.0" layoutY="120.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Register as">
+            <font>
+                <Font name="Segoe UI Bold" size="36.0" />
+            </font>
+        </Text>
+        <Button fx:id="onRegisterClick" layoutX="524.0" layoutY="487.0" mnemonicParsing="false" onAction="#onRegisterClick" prefHeight="26.0" prefWidth="274.0" style="-fx-background-color: #166831; -fx-font-weight: bold; -fx-font-size: 15; -fx-background-radius: 10; -fx-cursor: hand;" text="Register" textFill="WHITE" />
+
+        <ImageView fitHeight="65.0" fitWidth="160.0" layoutX="581.0" layoutY="15.0" pickOnBounds="true" preserveRatio="true">
+            <image>
+                <Image url="@images/logo.png" />
+            </image>
+        </ImageView>
+        <RadioButton layoutX="529.0" layoutY="135.0" mnemonicParsing="false" selected="true" style="-fx-font-size: 15; -fx-font-weight: bold;" text="farmers">
+         <toggleGroup>
+            <ToggleGroup fx:id="user1" />
+         </toggleGroup>
+        </RadioButton>
+        <RadioButton layoutX="620.0" layoutY="135.0" mnemonicParsing="false" style="-fx-font-size: 15; -fx-font-weight: bold;" text="buyers" toggleGroup="$user1" />
+        <ImageView fitHeight="74.0" fitWidth="323.0" layoutX="520.0" layoutY="530.0" pickOnBounds="true" preserveRatio="true">
+            <image>
+                <Image url="@images/googleplay.jpg" />
+            </image>
+        </ImageView>
+      <PasswordField fx:id="confirmPassword" layoutX="524.0" layoutY="444.0" prefHeight="36.0" prefWidth="274.0" promptText="Enter confirm password" style="-fx-background-color: #ffffff; -fx-border-radius: 10; -fx-border-color: #E5E5E5;" />
+      <Text layoutX="526.0" layoutY="439.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Confirm Password">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Text>
+      <Text layoutX="524.0" layoutY="190.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Name">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Text>
+      <TextField fx:id="nameField" layoutX="524.0" layoutY="195.0" prefHeight="36.0" prefWidth="274.0" promptText="Enter your name" style="-fx-background-color: #ffffff; -fx-border-color: #E5E5E5; -fx-border-radius: 10;" />
+      <TextField fx:id="locationField" layoutX="524.0" layoutY="315.0" prefHeight="36.0" prefWidth="274.0" promptText="Enter your location" style="-fx-background-color: #ffffff; -fx-border-color: #E5E5E5; -fx-border-radius: 10;" />
+      <Text layoutX="525.0" layoutY="310.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Location">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Text>
+      <Label layoutX="586.0" layoutY="525.0" text="Are you registered?" />
+      <Button fx:id="onSigninClick" layoutX="694.0" layoutY="520.0" mnemonicParsing="false" onAction="#onSigninClick" style="-fx-background-color: #FFFFFF;" text="sign in" />
+    </children>
+
+
+</AnchorPane>
